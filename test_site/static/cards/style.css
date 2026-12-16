@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+    margin: 0;
+    font-family: Helvetica, Arial, sans-serif;
+    padding: 20px;
+}
+
+.cards-row {
+    font-size: 0;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 342px;              /* 300 картинка + 40 padding + 2 border */
+    padding: 20px;
+    margin: 0 20px 20px 0;
+    border: 1px solid yellow;
+    border-radius: 20px;
+    font-size: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.25);
+}
+
+.card-photo {
+    display: block;
+    width: 300px;
+    margin: 0 auto;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.card:nth-child(1) .card-photo {
+    height: 260px;
+}
+
+.card:nth-child(2) .card-photo {
+    height: 220px;
+}
+
+.card:nth-child(3) .card-photo {
+    height: 290px;
+}
+
+.card:nth-child(4) .card-photo {
+    height: 210px;
+}
+
+.card-text {
+    margin: 10px 0;
+}
+
+.card-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 20px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top: 10px;
+}
+
+.card-button:hover {
+    background: white;
+    color: red;
+}
