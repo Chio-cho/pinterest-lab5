@@ -11,6 +11,10 @@
 <div class="cards-row">
     {% for item in goods %}
         <div class="card">
+            {% if item.sale %}
+                <span class="sale-badge">SALE</span>
+            {% endif %}
+
             <img class="card-photo" src="{% static item.img %}" alt="{{ item.label }}">
 
             <p class="card-text">{{ item.label }}</p>

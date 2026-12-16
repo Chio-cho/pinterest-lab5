@@ -15,9 +15,11 @@ body {
 }
 
 .card {
+    position: relative;
     display: inline-block;
     vertical-align: top;
-    width: 342px;              /* 300 картинка + 40 padding + 2 border */
+    width: 342px;
+    min-height: 520px;
     padding: 20px;
     margin: 0 20px 20px 0;
     border: 1px solid yellow;
@@ -60,6 +62,9 @@ body {
 }
 
 .card-button {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
     display: inline-block;
     padding: 10px 20px;
     font-size: 18px;
@@ -68,10 +73,22 @@ body {
     color: white;
     text-decoration: none;
     transition: background-color 0.3s ease, color 0.3s ease;
-    margin-top: 10px;
 }
 
 .card-button:hover {
     background: white;
     color: red;
+}
+
+.sale-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 4px 8px;
+    background: #2ec4f1;
+    color: black;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    z-index: 2;
 }
